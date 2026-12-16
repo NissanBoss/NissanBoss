@@ -47,6 +47,13 @@ Small tools. One binary each, nothing to install.
 - **[Waxwork](https://github.com/NissanBoss/Waxwork)**: what a model file does when you load it
 - **[Tidemark](https://github.com/NissanBoss/Tidemark)**: what something left behind after it ran
 
+### What still breaks things
+
+- **[Craquelure](https://github.com/NissanBoss/Craquelure)**: where an npm package cracks, found by fuzzing it with nothing to write first, and a short script that shows each bug
+
+The odd one out: it needs Node, and it runs the package it is testing, with
+its commands, writes and connections blocked.
+
 ### And besides
 
 - **[Fal](https://github.com/NissanBoss/Fal)**: a programming language in Spanish, with [a course](https://aprende.fal-lang.org) that marks its own exercises
