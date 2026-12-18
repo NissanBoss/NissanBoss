@@ -78,5 +78,3 @@ part myself instead of pulling in somebody else's.
 
 Go most of the time. Rust when it earns its place. Whatever fits the job,
 really.
-
-Spain.
