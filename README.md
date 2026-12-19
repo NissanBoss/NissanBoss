@@ -39,6 +39,7 @@ Small tools. One binary each, nothing to install.
 - **[Haunts](https://github.com/NissanBoss/Haunts)**: what the networks your computer remembers say about where you have been
 - **[Doormat](https://github.com/NissanBoss/Doormat)**: the keys you have left lying about
 - **[Ajar](https://github.com/NissanBoss/Ajar)**: which doors your own ssh folder leaves open
+- **[Rollcall](https://github.com/NissanBoss/Rollcall)**: which photos would not come back from your Immich backup
 
 ### What gets in
 
